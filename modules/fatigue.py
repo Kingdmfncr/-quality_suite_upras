@@ -7,12 +7,12 @@ C_PRIMARY  = "#00C896"
 C_SECONDARY= "#F5C842"
 C_DANGER   = "#E85D5D"
 C_WARNING  = "#F5A623"
-C_BG       = "#0A0A0F"
-C_SURF     = "#14141C"
-C_SURF2    = "#1E1E2E"
-C_TEXT     = "#F0F0F5"
-C_MUTED    = "#6B7280"
-C_BORDER   = "#2A2A3E"
+C_BG       = "#F5F5F7"
+C_SURF     = "#FFFFFF"
+C_SURF2    = "#EDEDF2"
+C_TEXT     = "#1D1D1F"
+C_MUTED    = "#6E6E73"
+C_BORDER   = "#E8E8ED"
 
 COLORS = {
     "primary": C_PRIMARY, "secondary": C_SECONDARY, "danger": C_DANGER,
@@ -113,9 +113,9 @@ def render(fatigue_df, ei_df, pole_filtre, mois_range):
                     "axis": {"range": [0, 100], "tickcolor": C_MUTED},
                     "bar": {"color": score_color(score_actuel)},
                     "steps": [
-                        {"range": [0, 60],  "color": "#1E1E2E"},
-                        {"range": [60, 80], "color": "#2A1A0A"},
-                        {"range": [80, 100],"color": "#2A0A0A"},
+                        {"range": [0, 60],  "color": "#EDEDF2"},
+                        {"range": [60, 80], "color": "#FFF3D6"},
+                        {"range": [80, 100],"color": "#FFE5E5"},
                     ],
                     "threshold": {"line": {"color": C_DANGER, "width": 3}, "value": 80}
                 },

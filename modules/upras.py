@@ -7,8 +7,8 @@ from data.demo_data import POLES, TYPES_EI, GRAVITES, STATUTS_EI, STATUTS_ACTION
 
 COLORS = {
     "primary": "#00C896", "secondary": "#F5C842", "danger": "#E85D5D",
-    "warning": "#F5A623", "bg": "#0A0A0F", "surface": "#14141C",
-    "surface2": "#1E1E2E", "text": "#F0F0F5", "muted": "#6B7280", "border": "#2A2A3E",
+    "warning": "#F5A623", "bg": "#F5F5F7", "surface": "#FFFFFF",
+    "surface2": "#EDEDF2", "text": "#1D1D1F", "muted": "#6E6E73", "border": "#E8E8ED",
 }
 
 CHART_DEFAULTS = dict(
@@ -108,7 +108,7 @@ def render(ei_df, actions_df, pole_filtre, mois_range):
             heat = heat[GRAVITES]
             fig4 = go.Figure(go.Heatmap(
                 z=heat.values, x=heat.columns.tolist(), y=heat.index.tolist(),
-                colorscale=[[0, "#14141C"], [0.5, COLORS["secondary"]], [1, COLORS["danger"]]],
+                colorscale=[[0, "#FFFFFF"], [0.5, COLORS["secondary"]], [1, COLORS["danger"]]],
                 text=heat.values, texttemplate="%{text}", showscale=True
             ))
             fig4.update_layout(title="Type × Gravité", **CHART_DEFAULTS)

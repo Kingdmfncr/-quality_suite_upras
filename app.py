@@ -20,20 +20,20 @@ st.markdown("""
 
 html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
-    background-color: #0A0A0F;
-    color: #F0F0F5;
+    background-color: #F5F5F7;
+    color: #1D1D1F;
 }
-.stApp { background-color: #0A0A0F; }
-section[data-testid="stSidebar"] { background-color: #14141C; border-right: 1px solid #2A2A3E; }
-.stTabs [data-baseweb="tab-list"] { background-color: #14141C; border-radius: 8px; padding: 4px; }
-.stTabs [data-baseweb="tab"] { color: #6B7280; border-radius: 6px; }
-.stTabs [aria-selected="true"] { background-color: #1E1E2E; color: #F0F0F5; }
-.stDataFrame { background-color: #14141C; }
+.stApp { background-color: #F5F5F7; }
+section[data-testid="stSidebar"] { background-color: #FFFFFF; border-right: 1px solid #E8E8ED; }
+.stTabs [data-baseweb="tab-list"] { background-color: #FFFFFF; border-radius: 8px; padding: 4px; }
+.stTabs [data-baseweb="tab"] { color: #6E6E73; border-radius: 6px; }
+.stTabs [aria-selected="true"] { background-color: #EDEDF2; color: #1D1D1F; }
+.stDataFrame { background-color: #FFFFFF; }
 div[data-testid="stMetricValue"] { color: #00C896; font-size: 1.8rem; font-weight: 700; }
-.stButton button { background-color: #00C896; color: #0A0A0F; border: none;
+.stButton button { background-color: #00C896; color: #F5F5F7; border: none;
                    border-radius: 8px; font-weight: 600; }
 .stButton button:hover { background-color: #00A87E; }
-.stSelectbox label, .stMultiSelect label, .stSlider label { color: #6B7280; }
+.stSelectbox label, .stMultiSelect label, .stSlider label { color: #6E6E73; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -56,11 +56,11 @@ with st.sidebar:
     <div style='text-align:center;padding:20px 0 8px;'>
       <div style='font-size:2rem;'>🏥</div>
       <div style='color:#00C896;font-size:1.2rem;font-weight:700;'>Quality Suite</div>
-      <div style='color:#6B7280;font-size:0.75rem;'>UPRAS — Aviation-Grade Safety</div>
+      <div style='color:#6E6E73;font-size:0.75rem;'>UPRAS — Aviation-Grade Safety</div>
     </div>
     """, unsafe_allow_html=True)
 
-    st.markdown("<hr style='border-color:#2A2A3E;'>", unsafe_allow_html=True)
+    st.markdown("<hr style='border-color:#E8E8ED;'>", unsafe_allow_html=True)
 
     module = st.radio(
         "Module",
@@ -74,9 +74,9 @@ with st.sidebar:
         label_visibility="collapsed"
     )
 
-    st.markdown("<hr style='border-color:#2A2A3E;'>", unsafe_allow_html=True)
+    st.markdown("<hr style='border-color:#E8E8ED;'>", unsafe_allow_html=True)
 
-    st.markdown("<p style='color:#6B7280;font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;'>Filtres</p>",
+    st.markdown("<p style='color:#6E6E73;font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;'>Filtres</p>",
                 unsafe_allow_html=True)
 
     pole_filtre = st.multiselect("Pôles", POLES, default=POLES)
@@ -90,10 +90,10 @@ with st.sidebar:
         value=(mois_uniques[0], mois_uniques[-1])
     )
 
-    st.markdown("<hr style='border-color:#2A2A3E;'>", unsafe_allow_html=True)
+    st.markdown("<hr style='border-color:#E8E8ED;'>", unsafe_allow_html=True)
 
     st.markdown("""
-    <div style='color:#6B7280;font-size:0.7rem;line-height:1.8;'>
+    <div style='color:#6E6E73;font-size:0.7rem;line-height:1.8;'>
       <div style='margin-bottom:4px;'>Données simulées 2025</div>
       <div>Construite par <strong style='color:#00C896;'>Gisèle Metouck</strong></div>
       <div>AI PM — CHU Rouen (2025)</div>

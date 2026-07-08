@@ -8,12 +8,12 @@ C_PRIMARY  = "#00C896"
 C_SECONDARY= "#F5C842"
 C_DANGER   = "#E85D5D"
 C_WARNING  = "#F5A623"
-C_BG       = "#0A0A0F"
-C_SURF     = "#14141C"
-C_SURF2    = "#1E1E2E"
-C_TEXT     = "#F0F0F5"
-C_MUTED    = "#6B7280"
-C_BORDER   = "#2A2A3E"
+C_BG       = "#F5F5F7"
+C_SURF     = "#FFFFFF"
+C_SURF2    = "#EDEDF2"
+C_TEXT     = "#1D1D1F"
+C_MUTED    = "#6E6E73"
+C_BORDER   = "#E8E8ED"
 
 COLORS = {
     "primary": C_PRIMARY, "secondary": C_SECONDARY, "danger": C_DANGER,
@@ -210,7 +210,7 @@ def render(ei_df, fat_df, nm_df, pole_filtre, mois_range):
             heat = heat[GRAVITES]
             fig7 = go.Figure(go.Heatmap(
                 z=heat.values, x=heat.columns.tolist(), y=heat.index.tolist(),
-                colorscale=[[0, "#14141C"], [0.5, C_SECONDARY], [1, C_DANGER]],
+                colorscale=[[0, "#FFFFFF"], [0.5, C_SECONDARY], [1, C_DANGER]],
                 text=heat.values, texttemplate="%{text}", showscale=True
             ))
             fig7.update_layout(title="Type EI x Gravite", **CHART_DEFAULTS)
