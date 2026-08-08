@@ -32,6 +32,10 @@ Format d'import attendu (CSV ou Excel) :
 
 Python · Pandas · Plotly · Streamlit · NumPy
 
+## Playbook
+
+Guide opératoire complet (Définitions/Process/Documentation/Templates) : [`PLAYBOOK.md`](PLAYBOOK.md).
+
 ## Construite par
 
 **Gisèle Metouck** — AI Product Manager & Data Analyst  
