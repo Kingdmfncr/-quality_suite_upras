@@ -3,6 +3,7 @@
 > Guide opératoire structuré en 4 volets (Définitions / Process / Documentation / Templates).
 > Suite inspirée des standards de gestion des risques de l'aviation civile, appliqués à la
 > qualité et sécurité des soins. Voir [`README.md`](README.md) pour le contexte complet.
+> **Dernière mise à jour** : 08/08/2026
 
 ---
 
